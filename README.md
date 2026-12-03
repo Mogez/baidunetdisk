@@ -1,4 +1,4 @@
-<h1 align="center">fuck_baidunetdisk</h1>
+<h1 align="center">baidunetdisk</h1>
 
 <p align="center">
   <strong>百度网盘客户端提速工具</strong><br>
